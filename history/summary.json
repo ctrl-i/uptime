@@ -5,11 +5,11 @@
     "icon": "https://raw.githubusercontent.com/ctrl-i/uptime/master/assets/boff.in.png",
     "slug": "boffin",
     "status": "down",
-    "uptime": "86.96%",
+    "uptime": "86.95%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "40.33%",
+    "uptimeYear": "40.25%",
     "time": 477,
     "timeDay": 0,
     "timeWeek": 0,
@@ -17,7 +17,7 @@
     "timeYear": 478,
     "dailyMinutesDown": {
       "2026-01-11": 16,
-      "2026-12-12": 420,
+      "2026-12-12": 815,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
@@ -244,13 +244,13 @@
     "icon": "https://raw.githubusercontent.com/ctrl-i/uptime/master/assets/ipv4.svg",
     "slug": "ip-address",
     "status": "down",
-    "uptime": "95.29%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "79.01%",
+    "uptime": "95.27%",
+    "uptimeDay": "72.57%",
+    "uptimeWeek": "96.08%",
+    "uptimeMonth": "99.10%",
+    "uptimeYear": "78.93%",
     "time": 123,
-    "timeDay": 139,
+    "timeDay": 0,
     "timeWeek": 139,
     "timeMonth": 135,
     "timeYear": 125,
@@ -335,7 +335,7 @@
       "2026-07-30": 1440,
       "2026-07-29": 1440,
       "2026-07-28": 741,
-      "2026-12-12": 0
+      "2026-12-12": 395
     }
   }
 ]
